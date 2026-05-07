@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: linear-gradient(180deg, skyblue, white); 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+}
+.login-container {
+    border: none;
+    width: 350px;
+    min-height: 350px;
+    padding: 20px 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+h2, .signin-info {
+    text-align: center;
+    margin: 5px 0;
+}
+input {
+    border: none;
+    background-color: rgb(248, 252, 252);
+    padding: 9px 10px;
+    margin: 7px 0;
+    width: 100%;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+input::placeholder{
+    color: #aaa;
+    transition: opacity 0.3s ease;
+}
+input:focus::placeholder {
+    opacity: 0;
+}
+.forgot-password {
+    text-decoration: none;
+    display: block;
+    text-align: right;
+    font-size: 14px;
+    color: black;
+}
+#signin-btn {
+    background-color: rgb(24, 22, 22);
+    color: white;
+    text-decoration: none;
+    border: none;
+    width: 100%;
+    display: block;
+    margin: 7px 0;
+    text-align: center;
+    padding: 10px;
+    border-radius: 7px;
+    box-sizing: 0 4px 4px rgba(0, 0, 0, 0.2);
+}
+#signin-btn:hover, #signin-btn:focus  {
+    background-color: rgb(114, 60, 60);
+}
+
+.alternate-sign-in {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 14px;
+}
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+button {
+    color: black;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+    padding: 5px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+button:hover, button:focus {
+    background-color: rgb(201, 201, 207);
+}
+.forgot-password:hover {
+    text-decoration: underline;
+}
+input:hover {
+    background-color: rgb(209, 208, 208);
+} 
+.icon {
+    display: block;
+    text-align: center;
+    font-size: 40px;
+}
