@@ -17,6 +17,6 @@ Udungeri Phymbarr
 Frontend Developer
 
 ## PREVIEW
-![App Screenshoot] (Screenshot.png)
+![App Screenshoot](Screenshot.png)
 
 ⭐ Don't forget to star this repo if you like it!
